@@ -96,8 +96,8 @@ Filters dynamically update all visuals.
 ---
 
 ## Dashboard Preview
-![Blinkit Sales Analytics Dashboard](dashboard.png)
-https://app.powerbi.com/groups/me/reports/2f6096d2-a6cc-4405-9398-36b34415025b/8608f3e8e8eabe74a1de?experience=power-bi
+![Blinkit Sales Analytics Dashboard](https://github.com/aman-kumar9110/Blinkit-dashboard/blob/main/snapshot_dashboard.png)
+
 
 
 ## Future Enhancements
